@@ -826,9 +826,16 @@ function fotoMiembro(m) {
     ? `<div class="miembro-foto"><img src="${esc(m.foto)}" alt="Foto de ${esc(m.nombre)}" loading="lazy"></div>`
     : `<div class="miembro-foto"><span class="iniciales" aria-hidden="true">${esc(iniciales(m.nombre))}</span></div>`;
 }
-const rolMiembro = (m) => [m.cargo, (m.periodos || []).map(String).join(" · ")].filter(Boolean).join(" · ");
+// "Integrante desde 2024-1"; con otro cargo, "Estudiante líder · Integrante desde 2024-1".
+// Si `desde` está vacío se usa el primer año de `periodos`.
+const rolMiembro = (m) => {
+  const desde = m.desde || (m.periodos || []).map(String).sort()[0];
+  const cargo = m.cargo || "Integrante";
+  if (!desde) return m.cargo || "";
+  return `${/^integrante$/i.test(cargo) ? "" : `${cargo} · `}Integrante desde ${desde}`;
+};
 
-// En la tarjeta va solo el cargo; los años y la descripción completa están en la ficha.
+// En la tarjeta va solo el cargo; desde cuándo está y la descripción completa van en la ficha.
 // Los docentes muestran además el inicio de su descripción.
 function tarjetaIntegrante(m, i, conResumen = false) {
   const lider = /líder/i.test(m.cargo || "") ? " es-lider" : "";
@@ -848,8 +855,8 @@ function abrirMiembro(m) {
     fichaMiembro.addEventListener("click", (e) => { if (e.target === fichaMiembro) fichaMiembro.close(); });
   }
   const enlaces = [
-    m.email ? `<a href="mailto:${esc(m.email)}">Correo</a>` : "",
-    m.linkedin ? `<a href="${esc(m.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>` : "",
+    m.email ? `<a class="ficha-icono" href="mailto:${esc(m.email)}" title="Correo" aria-label="Correo de ${esc(m.nombre)}">${ICONOS.correo}</a>` : "",
+    m.linkedin ? `<a class="ficha-icono" href="${esc(m.linkedin)}" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn de ${esc(m.nombre)}">${ICONOS.linkedin}</a>` : "",
     m.cvlac ? `<a href="${esc(m.cvlac)}" target="_blank" rel="noopener">CvLAC</a>` : "",
   ].join("");
   fichaMiembro.innerHTML = `<div class="ficha-cuerpo">
@@ -879,7 +886,7 @@ async function paginaIntegrantes() {
   const grupo = (cabeza, html, clase = "integrantes") => `${cabeza}<div class="${clase}">${html}</div>`;
   cont.innerHTML = [
     docentes.length ? grupo(titulo(docentes.length > 1 ? "Docentes" : "Docente"), docentes.map((m, i) => tarjetaIntegrante(m, i, true)).join(""), "integrantes integrantes--docentes") : "",
-    grupo(titulo(`Integrantes ${esc(hoy)}`), actuales.map((m, i) => tarjetaIntegrante(m, docentes.length + i)).join("") || '<p class="vacio">Pronto publicaremos el equipo de este año.</p>', "integrantes integrantes--estudiantes"),
+    grupo(titulo("Integrantes"), actuales.map((m, i) => tarjetaIntegrante(m, docentes.length + i)).join("") || '<p class="vacio">Pronto publicaremos el equipo de este año.</p>', "integrantes integrantes--estudiantes"),
   ].join("");
   revelar(".grupo-titulo, .miembro", cont);
   cont.addEventListener("click", (e) => {
