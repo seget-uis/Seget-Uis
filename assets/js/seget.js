@@ -846,6 +846,22 @@ function tarjetaIntegrante(m, i, conResumen = false) {
 }
 
 let fichaMiembro;
+// La foto es siempre cuadrada, así el recorte no depende del texto. Si la descripción es larga,
+// la ficha crece por pasos (foto y ancho a la vez) hasta que el texto cabe al lado de la foto.
+function ajustarFicha() {
+  if (!fichaMiembro || !fichaMiembro.open) return;
+  const texto = $(".ficha-texto", fichaMiembro);
+  texto.style.alignSelf = "start";
+  const poner = (lado) => fichaMiembro.style.setProperty("--lado", `${lado}px`);
+  const tope = Math.min(520, (window.innerWidth - 24) * .45);
+  let lado = 360;
+  for (poner(lado); texto.offsetHeight > lado; poner(lado)) {
+    lado += 20;
+    if (lado > tope) { poner(320); break; } // no cabe (tableta o texto enorme): foto cuadrada arriba y la ficha crece
+  }
+  texto.style.alignSelf = "";
+}
+window.addEventListener("resize", ajustarFicha);
 function abrirMiembro(m) {
   if (!fichaMiembro) {
     fichaMiembro = document.createElement("dialog");
@@ -871,6 +887,7 @@ function abrirMiembro(m) {
   </div>`;
   $(".ficha-cerrar", fichaMiembro).addEventListener("click", () => fichaMiembro.close());
   fichaMiembro.showModal();
+  ajustarFicha();
 }
 
 async function paginaIntegrantes() {
