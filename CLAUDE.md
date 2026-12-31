@@ -34,6 +34,8 @@ node pruebas/navegador.mjs                    # todas las páginas y secciones d
 node pruebas/navegador.mjs index.html         # solo algunas páginas
 ```
 
+Después de cambiar `assets/css/seget.css` o `assets/js/seget.js`, ejecuta `node pruebas/version.mjs` antes del commit. Actualiza el `?v=` de las páginas para que los visitantes reciban la versión nueva sin forzar la recarga. Con `--revisar` solo comprueba.
+
 El script sirve el sitio en local y recorre todas las páginas y secciones del menú en **escritorio (1440 × 900)** y **móvil (390 × 844)**. En cada una baja hasta el final para activar animaciones y carga diferida, y luego:
 
 - guarda una captura de la primera pantalla (`*-pantalla.png`) y otra de la página completa en `pruebas/resultados/`, carpeta que no se sube a git;
