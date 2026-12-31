@@ -39,6 +39,19 @@
       ]
     },
     {
+      "nombre": "Thomás Leopoldo Quiñonez Pineda",
+      "cargo": "Estudiante sublíder",
+      "programa": "Geología",
+      "foto": "",
+      "descripcion": "",
+      "linkedin": "",
+      "email": "",
+      "cvlac": "",
+      "periodos": [
+        "2026"
+      ]
+    },
+    {
       "nombre": "Ana Valentina Izarra Carrillo",
       "cargo": "Integrante",
       "programa": "Geología",
@@ -124,19 +137,6 @@
       "descripcion": "Soy estudiante de séptimo semestre de Geología e integrante del semillero de investigación en Geología Estructural y Tectónica. Tengo especial interés en las áreas de geología estructural, yacimientos minerales, geotecnia y estratigrafía. Cuento con habilidades en el manejo de Sistemas de Información Geográfica (SIG), mediante programas como QGIS y ArcGIS Pro, así como en el análisis estructural utilizando Stereonet. Además, tengo conocimientos en el manejo de herramientas informáticas como RStudio y Agisoft Metashape.",
       "linkedin": "",
       "email": "mileth2240596@correo.uis.edu.co",
-      "cvlac": "",
-      "periodos": [
-        "2026"
-      ]
-    },
-    {
-      "nombre": "Thomas Leopoldo Quiñonez Pineda",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
       "cvlac": "",
       "periodos": [
         "2026"

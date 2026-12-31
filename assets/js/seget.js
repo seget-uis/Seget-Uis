@@ -879,7 +879,7 @@ async function paginaIntegrantes() {
   const grupo = (cabeza, html, clase = "integrantes") => `${cabeza}<div class="${clase}">${html}</div>`;
   cont.innerHTML = [
     docentes.length ? grupo(titulo(docentes.length > 1 ? "Docentes" : "Docente"), docentes.map((m, i) => tarjetaIntegrante(m, i, true)).join(""), "integrantes integrantes--docentes") : "",
-    grupo(titulo(`Integrantes ${esc(hoy)}`), actuales.map((m, i) => tarjetaIntegrante(m, docentes.length + i)).join("") || '<p class="vacio">Pronto publicaremos el equipo de este año.</p>', "integrantes integrantes--estudiantes"),
+    grupo(titulo("Integrantes"), actuales.map((m, i) => tarjetaIntegrante(m, docentes.length + i)).join("") || '<p class="vacio">Pronto publicaremos el equipo de este año.</p>', "integrantes integrantes--estudiantes"),
   ].join("");
   revelar(".grupo-titulo, .miembro", cont);
   cont.addEventListener("click", (e) => {
