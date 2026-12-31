@@ -13,7 +13,7 @@
       "cvlac": ""
     },
     {
-      "nombre": "Angélica Alvarez",
+      "nombre": "Angélica Alvarez Naranjo",
       "cargo": "Docente",
       "programa": "Escuela de Geología UIS",
       "foto": "",
@@ -28,10 +28,10 @@
       "nombre": "Angélica María Cappacho Alvarez",
       "cargo": "Estudiante líder",
       "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
+      "foto": "assets/img/integrantes/Angelica.jpg",
+      "descripcion": "Soy estudiante de último semestre y líder del semillero, me interesa principalemente la geología estructural, mecánica de rocas y los hidrocarburos, disfruto especialmente del trabajo de campo, domino herramientas como StereoNet, WinTensor, ArcGIS y modelamiento 3D. Siempre con ganas de aprender, explorar y encontrar nuevas formas de entender nuestro planeta.",
+      "linkedin": "http://www.linkedin.com/in/angelicacappacho",
+      "email": "angelica2222422@correo.uis.edu.co",
       "cvlac": "",
       "periodos": [
         "2025",
@@ -65,26 +65,26 @@
       ]
     },
     {
-      "nombre": "Marily Quintero Esteves",
+      "nombre": "Silvia Alejandra García León",
       "cargo": "Integrante",
       "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
+      "foto": "assets/img/integrantes/Silvia.jpg",
+      "descripcion": "Soy estudiante de sexto semestre de geología, integrante del semillero de geología estructural y tectónica, con intereses en el área estructural y movimientos en masa, cartografía geológica y estudio de ambientes deposicionales; cuento con habilidades en herramientas como Qgis, Autocad y Civil 3D principalmente para diseños, con el interés de seguir aprendiendo y fortaleciendo mis conocimientos.",
       "linkedin": "",
-      "email": "",
+      "email": "Silvia2242517@correo.uis.edu.co",
       "cvlac": "",
       "periodos": [
         "2026"
       ]
     },
     {
-      "nombre": "Kevin Alexander Higuera Agudelo",
+      "nombre": "Daniel Augusto Peñaranda Ojeda",
       "cargo": "Integrante",
       "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
+      "foto": "assets/img/integrantes/Daniel.jpg",
+      "descripcion": "Soy estudiante de Sexto semestre de geología con afinidad por la Geología Estructural y Tectonica, Geología Económica y Yacimientos minerales. Soy miembro activo del SEGET (Semillero de Geología Estructural y Tectonica) y miembro activo de la junta del SGA (Society for Geology Applied to Mineral Deposits).",
       "linkedin": "",
-      "email": "",
+      "email": "daniel2242511@correo.uis.edu.co",
       "cvlac": "",
       "periodos": [
         "2026"
@@ -95,9 +95,9 @@
       "cargo": "Integrante",
       "programa": "Geología",
       "foto": "",
-      "descripcion": "",
+      "descripcion": "Soy estudiante de séptimo semestre de Geología con intereses en la geología estructural, en el estudio de yacimientos minerales, de igual manera seguiré ampliando mis conocimientos en el área de los hidrocarburos. Miembro activo del Semillero del SEGET (Geología Estructural y Tectónica). Por otro lado hago parte en el área de marketing del capítulo estudiantil SEG (Society of Economic Geologists).",
       "linkedin": "",
-      "email": "",
+      "email": "aura2222407@correo.uis.edu.co",
       "cvlac": "",
       "periodos": [
         "2026"
@@ -120,10 +120,10 @@
       "nombre": "Mileth Johana González Flórez",
       "cargo": "Integrante",
       "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
+      "foto": "assets/img/integrantes/Johana.jpg",
+      "descripcion": "Soy estudiante de séptimo semestre de Geología e integrante del semillero de investigación en Geología Estructural y Tectónica. Tengo especial interés en las áreas de geología estructural, yacimientos minerales, geotecnia y estratigrafía. Cuento con habilidades en el manejo de Sistemas de Información Geográfica (SIG), mediante programas como QGIS y ArcGIS Pro, así como en el análisis estructural utilizando Stereonet. Además, tengo conocimientos en el manejo de herramientas informáticas como RStudio y Agisoft Metashape.",
       "linkedin": "",
-      "email": "",
+      "email": "mileth2240596@correo.uis.edu.co",
       "cvlac": "",
       "periodos": [
         "2026"
@@ -153,201 +153,6 @@
       "cvlac": "",
       "periodos": [
         "2026"
-      ]
-    },
-    {
-      "nombre": "Benjamín García Maya",
-      "cargo": "Estudiante líder",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Maria Lucia Cartagena",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Juana Bayona",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Michell Daniela Muñoz",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Daniela Maria Llorente",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Jerson Leonel Bohorquez",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Juan Pablo Garcia",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Santiago Camargo",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Julian Felipe Rincón",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Paula Carolina Herrera",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Maikol Alejandro",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Yireth Natalia Madrid",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Laura Juliana Cristancho",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Maria Gabriela Sanabria",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
-      ]
-    },
-    {
-      "nombre": "Maria Cristina Lizcano",
-      "cargo": "Integrante",
-      "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
-      "cvlac": "",
-      "periodos": [
-        "2025"
       ]
     },
     {
