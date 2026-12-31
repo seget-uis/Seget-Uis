@@ -887,10 +887,10 @@ dialog.galeria::backdrop { background: rgba(20, 24, 16, .96); animation: cn-apar
   .integrantes--estudiantes .miembro h3 { font-size: 1rem; }
 }
 
-dialog.ficha-miembro { width: min(860px, 100% - 24px); border: 0; padding: 0; border-radius: 10px; background: var(--papel); color: var(--tinta); box-shadow: 0 30px 80px rgba(0,0,0,.35); }
+dialog.ficha-miembro { --lado: 360px; width: min(var(--lado) * 1.875 + 185px, 100% - 24px); border: 0; padding: 0; border-radius: 10px; background: var(--papel); color: var(--tinta); box-shadow: 0 30px 80px rgba(0,0,0,.35); }
 dialog.ficha-miembro::backdrop { background: rgba(30, 35, 24, .6); }
-.ficha-cuerpo { display: grid; grid-template-columns: 320px 1fr; }
-.ficha-cuerpo > .miembro-foto { aspect-ratio: auto; min-height: 360px; border: 0; }
+.ficha-cuerpo { display: grid; grid-template-columns: var(--lado) 1fr; }
+.ficha-cuerpo > .miembro-foto { aspect-ratio: 1; align-self: start; border: 0; }
 .ficha-texto { position: relative; padding: 34px 36px; }
 .ficha-texto h2 { font-size: 2rem; margin: 0 44px 0 0; }
 .ficha-texto .rol { font-size: .82rem; margin: 8px 0 18px; }
@@ -905,7 +905,7 @@ dialog.ficha-miembro::backdrop { background: rgba(30, 35, 24, .6); }
 .ficha-cerrar:hover { background: var(--arena); }
 @media (max-width: 700px) {
   .ficha-cuerpo { grid-template-columns: 1fr; }
-  .ficha-cuerpo > .miembro-foto { min-height: 0; aspect-ratio: 4 / 3; }
+  .ficha-cuerpo > .miembro-foto { aspect-ratio: 4 / 3; }
   .ficha-texto { padding: 24px 20px; }
   .ficha-texto h2 { font-size: 1.6rem; }
 }
