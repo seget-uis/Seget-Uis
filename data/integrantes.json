@@ -44,10 +44,10 @@
       "cargo": "Estudiante sublíder",
       "desde": "2026-1",
       "programa": "Geología",
-      "foto": "",
-      "descripcion": "",
-      "linkedin": "",
-      "email": "",
+      "foto": "assets/img/integrantes/Thomas.jpg",
+      "descripcion": "Soy estudiante de noveno semestre de Geología y sublíder del semillero. Mis intereses se centran en la geología estructural y regional, la termocronología, la vulcanología y los yacimientos minerales. Cuento con experiencia en Sistemas de Información Geográfica (ArcGIS Pro y QGIS) para cartografía geológica y teledetección, en Stereonet y Win-Tensor para el análisis cinemático y la inversión de esfuerzos, en Python para el procesamiento de datos geofísicos, y en modelamiento geológico 3D. Además, actualmente soy auxiliar de secretaría del capítulo estudiantil de la SEG (Society of Economic Geologists) de la UIS.",
+      "linkedin": "https://www.linkedin.com/in/thomasquinonez",
+      "email": "thomas1212ttt@gmail.com",
       "cvlac": "",
       "periodos": [
         "2026"
