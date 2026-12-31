@@ -896,9 +896,11 @@ dialog.ficha-miembro::backdrop { background: rgba(30, 35, 24, .6); }
 .ficha-texto .rol { font-size: .82rem; margin: 8px 0 18px; }
 .ficha-texto p { color: var(--gris); margin: 0 0 22px; }
 .ficha-texto .pendiente { font-style: italic; }
-.ficha-enlaces { display: flex; gap: 10px; flex-wrap: wrap; }
+.ficha-enlaces { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .ficha-enlaces a { font-weight: 600; font-size: .9rem; color: var(--bosque); border: 1.5px solid var(--bosque); border-radius: 6px; padding: 9px 14px; text-decoration: none; }
 .ficha-enlaces a:hover { background: var(--bosque); color: var(--papel); }
+.ficha-enlaces .ficha-icono { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; }
+.ficha-icono svg { width: 20px; height: 20px; }
 .ficha-cerrar { position: absolute; right: 18px; top: 18px; width: 40px; height: 40px; border: 0; border-radius: 6px; background: none; color: var(--bosque); font-size: 1.5rem; line-height: 1; cursor: pointer; }
 .ficha-cerrar:hover { background: var(--arena); }
 @media (max-width: 700px) {

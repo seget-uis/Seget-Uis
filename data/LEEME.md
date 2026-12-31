@@ -44,6 +44,7 @@ Quien tenga el año de `periodoActual` sale en "Integrantes"; los demás no se m
 {
   "nombre": "Nombre Apellido",
   "cargo": "Integrante",
+  "desde": "2024-1",
   "programa": "Geología",
   "foto": "assets/img/integrantes/nombre-apellido.jpg",
   "descripcion": "Biografía corta (una o dos frases).",
@@ -54,6 +55,7 @@ Quien tenga el año de `periodoActual` sale en "Integrantes"; los demás no se m
 }
 ```
 
+`desde` es el semestre de ingreso y sale en la ficha como "Integrante desde 2024-1"; si está vacío, se muestra el primer año de `periodos`.
 Si `foto` está vacía se muestran las iniciales; si `linkedin`, `email` o `cvlac` están vacíos, el botón no aparece.
 Use fotos cuadradas. Al empezar un año nuevo, cambie `periodoActual` y agregue el año a `periodos` de quienes siguen.
 
