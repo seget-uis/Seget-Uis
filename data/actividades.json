@@ -29,9 +29,11 @@
       "En la última estación trabajamos en dos grupos: uno determinó la cinemática de fallas con estructuras tipo Riedel y escalones, y el otro caracterizó pliegues parásitos para entender la vergencia de la zona. Al final integramos los datos en una interpretación del estilo estructural del área."
     ],
     "imagenes": [
-      "assets/img/actividades/2026/zapatoca-b.jpg",
-      "assets/img/actividades/2026/zapatoca-a.jpg",
-      "assets/img/actividades/2026/zapatoca-c.jpg"
+      "assets/img/actividades/2026/sogamoso-afloramiento.jpg",
+      "assets/img/actividades/2026/sogamoso-ladera.jpg",
+      "assets/img/actividades/2026/sogamoso-falla.jpg",
+      "assets/img/actividades/2026/sogamoso-rio.jpg",
+      "assets/img/actividades/2026/sogamoso-milpies.jpg"
     ]
   },
   {
@@ -45,7 +47,6 @@
     ],
     "imagenes": [
       "assets/img/actividades/2026/wintensor-b.jpg",
-      "assets/img/actividades/2026/wintensor-a.jpg",
       "assets/img/actividades/2026/wintensor-c.jpg"
     ]
   },
@@ -124,10 +125,10 @@
       "Cerramos con una caminata por el río Umpalá, donde enseñamos a tomar datos estructurales, observamos la dinámica del río y reconocimos una falla y un dique basáltico para reconstruir la historia geológica del territorio."
     ],
     "imagenes": [
-      "assets/img/actividades/2026/cepita-c.jpg",
-      "assets/img/actividades/2026/cepita-d.jpg",
-      "assets/img/actividades/2026/cepita-f.jpg",
-      "assets/img/actividades/2026/cepita-g.jpg",
+      "assets/img/actividades/2026/cepita-parque.jpg",
+      "assets/img/actividades/2026/cepita-rocas.jpg",
+      "assets/img/actividades/2026/cepita-biblioteca.jpg",
+      "assets/img/actividades/2026/cepita-calle.jpg",
       "assets/img/actividades/2026/cepita-e.jpg",
       "assets/img/actividades/2026/cepita-b.jpg",
       "assets/img/actividades/2026/cepita-a.jpg"
@@ -252,7 +253,6 @@
       "Con muestras de roca del semillero buscamos identificar y esquematizar el criterio de Riedel u otros indicadores cinemáticos a partir de una falla maestra definida en cada muestra."
     ],
     "imagenes": [
-      "assets/img/actividades/2026/riedel-2-a.jpg",
       "assets/img/actividades/2026/riedel-2-b.jpg"
     ]
   },
@@ -296,8 +296,7 @@
       "Continuamos el trazo de fallas del corte regional según la configuración tectónica de cada cordillera, considerando cinemática y vergencia."
     ],
     "imagenes": [
-      "assets/img/actividades/2026/cortes-2-b.jpg",
-      "assets/img/actividades/2026/cortes-2-a.jpg"
+      "assets/img/actividades/2026/cortes-2-b.jpg"
     ]
   },
   {
